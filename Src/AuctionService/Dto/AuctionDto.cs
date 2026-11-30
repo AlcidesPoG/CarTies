@@ -7,7 +7,7 @@ namespace AuctionService.Dto
     {
         public required string Id { get; set; } = Guid.NewGuid().ToString();
         public int ReservePrice { get; set; } = 0;
-        public string Seller { get; set; }
+        public required string Seller { get; set; }
         public string? Winner { get; set; }
         public int? SouldAmount { get; set; }
         public int? CurrentHighBid { get; set; }

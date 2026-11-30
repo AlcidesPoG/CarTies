@@ -15,7 +15,7 @@ namespace AuctionService.Data
         private static void SeedData(AuctionDbContext context)
         {
             context.Database.Migrate();
-
+ 
             if (context.Auctions.Any())
             {
                 Console.WriteLine("Already have data - no need to seed");

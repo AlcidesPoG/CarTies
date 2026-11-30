@@ -11,10 +11,11 @@ EXPOSE 8080
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
-COPY ["AuctionService/AuctionService.csproj", "AuctionService/"]
-RUN dotnet restore "./AuctionService/AuctionService.csproj"
+COPY ["Src/AuctionService/AuctionService.csproj", "Src/AuctionService/"]
+COPY ["Src/Contracts/Contracts.csproj", "Src/Contracts/"]
+RUN dotnet restore "./Src/AuctionService/AuctionService.csproj"
 COPY . .
-WORKDIR "/src/AuctionService"
+WORKDIR "/src/Src/AuctionService"
 RUN dotnet build "./AuctionService.csproj" -c $BUILD_CONFIGURATION -o /app/build
 
 # Esta fase se usa para publicar el proyecto de servicio que se copiará en la fase final.

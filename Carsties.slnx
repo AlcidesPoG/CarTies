@@ -1,6 +1,16 @@
 <Solution>
-  <Folder Name="/Elementos de la solución/">
-    <File Path="docker-compose.yml" />
+  <Folder Name="/Elementos de la solución/" />
+  <Folder Name="/Tests/">
+    <Project Path="../tests/AuctionService.Tests/AuctionService.Tests.csproj" Id="64f517d2-b8e5-4081-91c4-2cb706c83b23" />
   </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
   <Project Path="Src/AuctionService/AuctionService.csproj" />
+  <Project Path="Src/BidService/BidService.csproj" />
+  <Project Path="Src/Contracts/Contracts.csproj" Id="07ec6053-7f58-4f91-addf-5e750158d1d7" />
+  <Project Path="Src/GatewayService/GatewayService.csproj" Id="b6949819-5b59-4ed8-a338-557edb5cd6f2" />
+  <Project Path="Src/Identityservice/Identityservice.csproj" Id="cc4d5364-d369-4065-9c9b-8dd683b0e090" />
+  <Project Path="Src/NotificationService/NotificationService.csproj" Id="2b4f2b09-a2b7-472c-b7da-d0508917863a" />
+  <Project Path="Src/SearchService/SearchService.csproj" Id="9a9ba1f1-b522-4bbd-9340-cecca3f163d5" />
 </Solution>

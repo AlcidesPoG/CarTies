@@ -7,6 +7,6 @@
         public string? Description { get; set; }
         public int? Year { get; set; }
         public string? Color { get; set; }
-        public string? Mileage { get; set; }
+        public int? Mileage { get; set; }
     }
 }
